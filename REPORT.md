@@ -1,0 +1,5 @@
+- Pada line ke 9 variabel `x` diganti menjadi `n` agar konsisten dengan parameter fungsi faktorial.
+- Pada line ke 10 perhitungan faktorial diperbaiki: `fact_rec(n - 1)` bukan `fact_rec(x - 0)`.
+- Pada line ke 24 format `scanf("%lf", &menu)` diubah menjadi `scanf("%d", &menu)` karena `menu` bertipe `int`.
+- Pada line ke 28 deklarasi variabel `a, b;` ditambahkan dengan tipe data `ll a, b;` (menggunakan typedef long long).
+- Pada line ke 31 kata `manu` diganti menjadi `menu` di dalam `switch`.
